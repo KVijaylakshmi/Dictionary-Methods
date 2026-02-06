@@ -2,10 +2,7 @@
 Python has a set of built-in methods that you can use on dictionaries.
 Method	Description
 clear():	Removes all the elements from the dictionary
-# dictionary with some initial values
 d = {'apple': 2, 'banana': 3, 'orange': 1}
-
-# performing some operations
 d['apple'] = 5
 
 d.clear()
@@ -13,13 +10,7 @@ d.clear()
 print(d)
 copy():	Returns a copy of the dictionary
 original = {1: 'girl', 2: 'friend'}
-
-# copying using copy() function
 new = original.copy()
-
-# removing all elements from the list
-# Only new list becomes empty as copy()
-# does shallow copy.
 new.clear()
 
 print('new: ', new)
